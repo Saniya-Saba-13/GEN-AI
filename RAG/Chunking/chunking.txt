@@ -1,0 +1,26 @@
+Chunking :
+
+What is Chunking?
+It converts or splits the document into small parts(chunks).
+
+why it is required and can we take the entire context ?
+No, if we take entire context(document), during retrival we wont be getting relevant chunks.
+Chunking helps to retrieve the correct chunks.
+
+Chunking Techniques:
+1)Fixed size chunking
+2)Chunk overlap chunking
+3)Sentence based chunking
+4)Paragraph based chunking
+5)Recursive chunking
+6)Semantic chunking
+7)Document structured chunking
+8)Agent - LLM based chunking 
+
+1) Fixed size chunking
+context= SaniyaSaba loves studying machine learning and gen ai
+it splits the document into chunks based on size.
+chunk_size=20 #it means each chunk will have 10 characters
+chunk 1 = SaniyaSaba loves stu
+chunk 2 = dying machine learni
+chunk 3 = ng and gen ai                                                                            

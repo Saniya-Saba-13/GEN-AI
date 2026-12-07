@@ -1,0 +1,19 @@
+LLM is a foundation model which is pretrained with vast amount of data which generates the text.
+LLM is a part of RAG
+
+For specific domain we cant only use LLM(because llm is pretrained). for domain specific we use RAG Architecture, LLM should be part of it.
+Ex: medical domain
+
+RAG(Retrieval Augmented Generation)
+🥰💠🤍😤😢😐😭🦒🤷‍♀️
+
+What is RAG?
+     RAG is a technique that retrieve the relevant information from the external source and used to genarate accurate information, 
+context based by using LLM. (retrieves the data based on similarity it retrieves the data based on context--SQL requires query
+to retrieve data from db and it is not going to retrieve based on context)
+
+Where it is used?
+     
+Chatbots
+Chatbots + AI Agents
+Chatbots + MCP(Model Context Protocol) 
